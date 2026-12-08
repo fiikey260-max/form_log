@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #3498d0;
+  color: #333;
+}
+
+.page {
+  width: min(710px, calc(100% - 32px));
+  margin: 46px auto 0;
+}
+
+.signup-card {
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18);
+}
+
+.card-header {
+  padding: 28px 38px 29px;
+  border-bottom: 1px solid #eee;
+}
+
+.card-header h1 {
+  margin: 0 0 16px;
+  font-size: 32px;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.card-header p {
+  margin: 0;
+  color: #888;
+  font-size: 16px;
+}
+
+.signup-form {
+  padding: 29px 38px 46px;
+}
+
+.signup-form > input,
+.name-row input {
+  width: 100%;
+  height: 50px;
+  padding: 0 16px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  outline: none;
+  background: #f1f1f1;
+  color: #333;
+  font: inherit;
+  font-size: 14px;
+}
+
+.signup-form > input {
+  display: block;
+  margin-top: 20px;
+}
+
+.name-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 21px;
+}
+
+.signup-form input:focus {
+  border-color: #3498d0;
+  background: #fff;
+}
+
+.signup-form input::placeholder {
+  color: #777;
+  opacity: 1;
+}
+
+.terms {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 37px 0 39px;
+  color: #888;
+  font-size: 14px;
+}
+
+.terms input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: #3498d0;
+}
+
+a {
+  color: #5487a3;
+  text-decoration: underline;
+}
+
+.signup-form button {
+  width: 155px;
+  height: 50px;
+  border: 0;
+  border-radius: 4px;
+  background: #3498d0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.signup-form button:hover {
+  background: #2788bf;
+}
+
+.login-link {
+  margin: 15px 0 0;
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #fff;
+}
+
+@media (max-width: 560px) {
+  .page {
+    margin-top: 24px;
+  }
+
+  .card-header,
+  .signup-form {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .name-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card-header h1 {
+    font-size: 28px;
+  }
+}
